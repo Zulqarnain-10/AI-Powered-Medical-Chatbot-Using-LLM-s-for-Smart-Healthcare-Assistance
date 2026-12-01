@@ -1,6 +1,6 @@
 # Importing necessary functions from setuptools for packaging
 from setuptools import find_packages, setup
-
+ 
 # Defining the setup configuration for the Generative AI project
 setup(
     name='Generative AI Project',           # Name of the project/package
